@@ -1,9 +1,9 @@
 // Simple Wysnime demo script
 const sampleShows = [
-  { id:1, title:"Naruto Shippuden", desc:"Petualangan ninja muda", thumb:"https://placehold.co/400x240?text=Naruto", episodes:[
-    {title:"Episode 1", src:"https://www.w3schools.com/html/mov_bbb.mp4"},
-    {title:"Episode 2", src:"https://www.w3schools.com/html/mov_bbb.mp4"},
-    {title:"Episode 3", src:"https://www.w3schools.com/html/mov_bbb.mp4"}
+  { id:1, title:"Naruto Kecil", desc:"Petualangan ninja yatim piatu", thumb:"https://placehold.co/400x240?text=Naruto", episodes:[
+    {title:"Episode 1", src:"https://v1.samehadaku.how/naruto-kecil-episode-220/"},
+    {title:"Episode 2", src:"https://v1.samehadaku.how/naruto-kecil-episode-220/"},
+    {title:"Episode 3", src:"https://v1.samehadaku.how/naruto-kecil-episode-220/"}
   ]},
   { id:2, title:"One Piece", desc:"Petualangan Luffy dan kru", thumb:"https://placehold.co/400x240?text=One+Piece"},
   { id:3, title:"Demon Slayer", desc:"Pemburu iblis", thumb:"https://placehold.co/400x240?text=Demon+Slayer"},
